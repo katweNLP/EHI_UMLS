@@ -1,0 +1,5 @@
+scispacy==0.5.4
+spacy>=3.5
+numpy>=1.24
+pandas>=1.5
+streamlit>=1.28
